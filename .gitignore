@@ -1,0 +1,15 @@
+# Private working files in a newly initialized copy. Already tracked files remain tracked.
+/Family notes.txt
+/Inbox/
+/Research/
+/Tables/*.csv
+/Results/
+*.ged
+*.gedcom
+*.zip
+*.sqlite*
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.env*
