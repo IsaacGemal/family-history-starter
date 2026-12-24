@@ -29,3 +29,7 @@ The viewer starts empty. A research session fills the [five tables](Tables/Guide
 The viewer runs offline and makes no automatic requests. Public source links open only when clicked. The research assistant may process the files you give it and use online search. Include only material you are comfortable using that way. The prompt limits web activity to read-only public research. It forbids outreach, new accounts, payment and publication.
 
 **Never publish your working folder or the filled viewer.** Hidden leads, notes and living people are still in the generated HTML. The ignore file can help with new files but cannot protect edits to already tracked files. Work in a downloaded ZIP copy outside source control. Share only a separate copy you have reviewed and redacted.
+
+## Optional: share what you found
+
+Old records are often researched again and again by distant relatives who never meet. If you want others to benefit from your work, paste [SHARE.txt](SHARE.txt) after a research session. It looks up your deceased ancestors at [OpenAncestry](https://openancestry.org), an open database of historical records, and drafts entries for the ones you can back with a public source. Nothing is published until you approve the list. Searching needs no account but sends those names to the site. Publishing needs a Bluesky or other AT Protocol account. Your folder, viewer and living relatives stay private.
